@@ -1,11 +1,11 @@
-rank,Degree centrality,Betweenness,PageRank
-1,Samuel L. Jackson,Antonio Banderas,Samuel L. Jackson
-2,Nicolas Cage,Jackie Chan,Nicolas Cage
-3,Bruce Willis,Samuel L. Jackson,Liam Neeson
-4,Robert De Niro,Om Puri,Robert De Niro
-5,Liam Neeson,Omar Sharif,Bruce Willis
-6,Morgan Freeman,Tony Jaa,Morgan Freeman
-7,Willem Dafoe,Russell Crowe,Willem Dafoe
-8,Christopher Walken,Shun Oguri,Münir Özkul
-9,Alec Baldwin,Olga Kurylenko,Antonio Banderas
-10,John Goodman,Liam Neeson,Clint Eastwood
+rank,Degree centrality,Betweenness,PageRank,Clustering
+1,Samuel L. Jackson,Antonio Banderas,Samuel L. Jackson,Annette Kellerman
+2,Nicolas Cage,Jackie Chan,Nicolas Cage,William E. Shay
+3,Bruce Willis,Samuel L. Jackson,Liam Neeson,Leah Baird
+4,Robert De Niro,Om Puri,Robert De Niro,Mrs. Herbert Brenon
+5,Liam Neeson,Omar Sharif,Bruce Willis,Edmund Mortimer
+6,Morgan Freeman,Tony Jaa,Morgan Freeman,Lewis Hooper
+7,Willem Dafoe,Russell Crowe,Willem Dafoe,Mrs. Allen Walker
+8,Christopher Walken,Shun Oguri,Münir Özkul,Millie Liston
+9,Alec Baldwin,Olga Kurylenko,Antonio Banderas,Katherine Lee
+10,John Goodman,Liam Neeson,Clint Eastwood,Bessie Barriscale

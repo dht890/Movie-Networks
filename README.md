@@ -27,7 +27,7 @@ cd <repo-folder>
 python -m venv .venv
 source .venv/bin/activate          # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
-jupyter notebook 12_final_graphs_revenue.ipynb
+jupyter notebook final_graphs.ipynb
 ```
 
 Run the notebook from top to bottom. **You don't need the raw dataset.** The cleaned film set and the betweenness results are included as cached `.pkl` files in `data/`, and the notebook loads them automatically.

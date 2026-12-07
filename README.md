@@ -1,4 +1,4 @@
-﻿# Actor Collaboration Network and Movie Success
+# Actor Collaboration Network and Movie Success
 
 This project builds a network of actors from films with reported box-office revenue and asks whether movies with highly connected, influential casts are more successful than movies with less-connected casts. Two actors are linked when they appeared in the same film. The first notebook describes the network's structure (degree distribution, core, communities, clustering) and compares ways of ranking actors: degree, betweenness centrality, PageRank and clustering coefficient. The second notebook scores every film by the connectedness of its cast and relates that score to revenue and IMDb rating.
 
